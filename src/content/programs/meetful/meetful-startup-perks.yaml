@@ -1,0 +1,90 @@
+draft: false
+provider_slug: meetful
+title: Meetful Startup Perks
+meta_title: Meetful Startup Perks - Free Premium Plan for Startups
+intro: >-
+  Get 1 month of Meetful Premium free for any startup or builder (no credit card
+  required), or 3 months free per team member for VC-backed and
+  accelerator-backed companies.
+description: >-
+  Meetful combines instant zero-download browser video rooms, an unlimited AI
+  notetaker for Zoom, Google Meet, and Microsoft Teams, shared meeting
+  workspaces, cross-meeting AI search, and native MCP agents. Startups and
+  builders can activate 1 month of Meetful Premium free with no card required
+  and no auto-renewal, while funded and accelerator-backed companies unlock 3
+  months free per team member.
+status: Active
+tags:
+  - video
+  - collaboration
+  - ai
+  - agents
+  - productivity
+url: https://meetful.com/perks
+value_type: credits
+currency: USD
+min_value: 10
+max_value: 300
+community_notes: []
+tiers:
+  - name: Public Startup Perk
+    intro: >-
+      1 month of Meetful Premium free per user with no credit card required and
+      zero auto-renewal.
+    max_value: 10
+    url: https://meetful.com/perks
+    benefits:
+      - 1 month of Meetful Premium free ($10/user value)
+      - 1,000 stored video minutes with synchronized transcripts
+      - Unlimited Zoom, Google Meet, and Microsoft Teams AI notetaker
+      - Cross-meeting Ask all and Search all plus native MCP agents
+      - No credit card required and no automatic paid renewal
+    benefits_level: 1
+    duration:
+      - 1 month
+    eligibility:
+      - Open to startups, founders, and builders worldwide
+      - No credit card or partner code required
+    effort_level: 1
+    steps_to_apply:
+      - name: Claim 1 Month Free
+        description: >-
+          Open the direct claim link and sign in to activate 1 month of Meetful
+          Premium immediately.
+        action: Claim Perk
+        action_url: https://meetful.com/gift/MeetfulPerk1MoPremium001
+  - name: Funded & Accelerator Perk
+    intro: >-
+      3 months of Meetful Premium free per team member for venture-backed,
+      angel-backed, and accelerator-backed companies.
+    max_value: 300
+    url: https://meetful.com/perks/funded
+    benefits:
+      - 3 months of Meetful Premium free per team member ($30/user value)
+      - Unlimited Zoom, Google Meet, and Microsoft Teams AI notetaker
+      - 1,000 stored video minutes and cross-meeting AI search
+      - Native MCP agent connections and 120 min/month legal counsel
+      - Zero credit card required and custom partner codes available
+    benefits_level: 2
+    duration:
+      - 3 months
+    eligibility:
+      - Venture-backed, angel-backed, or accelerator-backed startups
+      - Portfolio companies of participating VC, bank, or incubator partners
+    effort_level: 1
+    steps_to_apply:
+      - name: Claim 3 Months Free
+        description: >-
+          Visit Meetful Funded Perks or use the direct claim link to activate 3
+          months of Meetful Premium for your team.
+        action: Claim Funded Perk
+        action_url: https://meetful.com/perks/funded
+faq:
+  - question: Is a credit card required to redeem the Meetful startup perk?
+    answer: >-
+      No. Both the 1-month public startup perk and the 3-month funded startup
+      perk activate with zero credit card and do not auto-renew.
+  - question: What happens after the free Premium months end?
+    answer: >-
+      Your account smoothly reverts to the free tier and all existing
+      recordings, transcripts, and meeting recaps remain accessible.
