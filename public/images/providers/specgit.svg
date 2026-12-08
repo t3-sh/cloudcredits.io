@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254" role="img" aria-labelledby="title">
+  <title id="title">specgit</title>
+  <!-- Recreated by hand from branding/specgit-icon-light-transparent.png: the shapes were measured on the PNG, not traced. Owner to confirm. -->
+  <defs>
+    <linearGradient id="branch" gradientUnits="userSpaceOnUse" x1="0" y1="311" x2="0" y2="928">
+      <stop offset="0.000" stop-color="#0262ea"/>
+      <stop offset="0.193" stop-color="#0065ea"/>
+      <stop offset="0.241" stop-color="#0065e9"/>
+      <stop offset="0.306" stop-color="#0067e7"/>
+      <stop offset="0.436" stop-color="#0172da"/>
+      <stop offset="0.566" stop-color="#0080c8"/>
+      <stop offset="0.695" stop-color="#018fb7"/>
+      <stop offset="0.825" stop-color="#029ba7"/>
+      <stop offset="0.963" stop-color="#02a89d"/>
+      <stop offset="1.000" stop-color="#00a495"/>
+    </linearGradient>
+  </defs>
+
+  <!-- The page: paper behind the left panel, then the outline with the panel cut out. The right panel stays open, as in the PNG. -->
+  <path fill="#fefefe" d="M298.5 268.2A38 38 0 0 1 337.7 229L644.7 229Q651.9 229 651.9 236.2L651.9 963.3Q651.9 974.5 640.7 974.5L337.7 974.5A38 38 0 0 1 298.5 935.3Z"/>
+  <path fill="#213041" fill-rule="evenodd" d="M262.8 269.4A76.7 76.7 0 0 1 339.5 192.7L831.01 192.7A34.5 34.5 0 0 1 855.4 202.8L957.53 304.93A75 75 0 0 1 979.5 357.97L979.5 441.1A10.6 10.6 0 0 1 958.3 441.1L954.51 378.81C953.61 363.88 944.29 343.19 933.71 332.61L834.84 233.74Q831.3 230.2 826.3 230.2L681.1 230.2Q674.1 230.2 674.1 237.2L674.1 928.6C674.1 959.3 703.9 992.5 733.8 992.5A10.2 10.2 0 0 1 733.8 1012.9L338.6 1012.9A75.8 75.8 0 0 1 262.8 937.1ZM299.7 268.2A38 38 0 0 1 337.7 230.2L644.7 230.2Q650.7 230.2 650.7 236.2L650.7 963.3Q650.7 973.3 640.7 973.3L337.7 973.3A38 38 0 0 1 299.7 935.3Z"/>
+
+  <!-- The left panel: a heading, a line of code, a list, and the gray lines of text. -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#0163ea" stroke-width="17" d="M364.9 319.9V376.6M411.9 319.9V376.6M364.9 348.4H411.9"/>
+    <path stroke="#9fa7b7" stroke-width="25.7" d="M465.9 347.3H580.1M368.5 429.3H580.3M519.8 563.6H580.3M368.4 657.4H580.3M435.9 776.4H583M435.8 866.4H582.9"/>
+    <path stroke="#01a1a6" stroke-width="15.6" d="M380.8 541.8 363.4 563.3 380.8 584.1M424.3 532.1 408 593.4M451.9 541.8 469.4 563.5 451.9 584.1"/>
+  </g>
+  <circle cx="372.4" cy="776.1" r="14.9" fill="#00a0a9"/>
+  <circle cx="372.4" cy="865.8" r="14.9" fill="#00a4a0"/>
+
+  <!-- The branch: three nodes on one blue-to-teal gradient, the second node leaving the line in a curve. One path, so the joins paint once. -->
+  <path fill="none" stroke="url(#branch)" stroke-width="29.1" d="M781.3 409.8V829.3M781.3 718.3C781.3 650.7 822.8 609 897.4 575.5M738.6 368a42.8 42.8 0 1 0 85.6 0a42.8 42.8 0 1 0 -85.6 0M890.6 551.3a42.8 42.8 0 1 0 85.6 0a42.8 42.8 0 1 0 -85.6 0M738.6 871.5a42.8 42.8 0 1 0 85.6 0a42.8 42.8 0 1 0 -85.6 0"/>
+  <g fill="#fefefe">
+    <circle cx="781.4" cy="368" r="28.8"/>
+    <circle cx="933.4" cy="551.3" r="28.8"/>
+    <circle cx="781.4" cy="871.5" r="28.8"/>
+  </g>
+</svg>

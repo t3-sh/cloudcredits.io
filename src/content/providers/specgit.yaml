@@ -1,0 +1,15 @@
+active: true
+name: "specgit"
+short_name: "specgit"
+slug: "specgit"
+color: "#0F80C0"
+url: "https://specgit.com"
+intro: "Real-time collaboration rooms for humans and agents, backed by GitHub, across browser, Obsidian, and connected MCP agents."
+best_deal: "Year 1 free + Year 2 50% off (up to $14,400)"
+video: "https://www.youtube.com/watch?v=_jxTqlcg9OI"
+tags:
+  - "collaboration"
+  - "docs"
+  - "dev tools"
+  - "agents"
+  - "productivity"

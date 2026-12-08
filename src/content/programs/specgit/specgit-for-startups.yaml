@@ -1,0 +1,82 @@
+provider_slug: "specgit"
+title: "specgit for startups"
+meta_title: "100% off specgit Pro in Year 1 and 50% off in Year 2 (up to $14,400)"
+intro: "Qualifying startups under 5 years old with under $5M raised get specgit Pro free in Year 1 and 50% off in Year 2, up to 100 editor seats via partners or up to 50 seats direct."
+description: "specgit for startups gives early-stage software and product teams real-time collaborative editing, visual Canvas boards, Obsidian sync, and remote MCP agent access directly on top of their GitHub repositories. Qualifying startups get 100% off specgit Pro ($0 per seat per month) in Year 1 and 50% off ($4 per seat per month) in Year 2, compared to the standard $8 per seat per month rate. Viewing and commenting are free for the whole company, and only editors use seats. Partner-referred startups receive up to 100 discounted Pro seats (up to $14,400 in savings over 24 months), and bootstrapped or self-funded startups can apply directly with no investor required for up to 50 discounted Pro seats (up to $7,200 in savings over 24 months)."
+status: "Active"
+tags:
+  - "collaboration"
+  - "docs"
+  - "dev tools"
+  - "agents"
+  - "productivity"
+url: "https://specgit.com/startups"
+value_type: "discount"
+currency: "USD"
+min_value: 7200
+max_value: 14400
+community_notes: []
+
+tiers:
+  - name: "Partner Track (Up to 100 Pro Seats)"
+    intro: "For startups referred by an approved accelerator, startup bank, or investor."
+    max_value: 14400
+    url: "https://specgit.com/startups"
+    benefits:
+      - "100% off specgit Pro ($0/seat/month) in Year 1 for up to 100 editor seats"
+      - "50% off specgit Pro ($4/seat/month) in Year 2 for up to 100 editor seats"
+      - "Up to $14,400 in total savings over 24 months"
+      - "Unlimited free viewers and commenters plus remote MCP agent access"
+      - "Live browser editing, Canvas boards, and Obsidian sync backed by GitHub"
+    benefits_level: 3
+    duration:
+      - "24 months (12 months free + 12 months at 50% off)"
+    eligibility:
+      - "Referred by an approved accelerator, startup bank, or investor"
+      - "Software or product startup under 5 years old"
+      - "Under $5M in total funding raised"
+      - "New paying specgit organization with an active GitHub org"
+      - "Application submitted with a company work email"
+    effort_level: 1
+    steps_to_apply:
+      - name: "Apply in 60 seconds"
+        description: "Submit your company name, website, GitHub organization, work email, and partner or referrer name at specgit.com/startups."
+        action: "Apply Now"
+        action_url: "https://specgit.com/startups"
+      - name: "Activate your organization"
+        description: "Applications are reviewed within 1 to 2 business days; approved teams receive an organization-locked activation link."
+
+  - name: "Direct Track (Up to 50 Pro Seats, No Investor Required)"
+    intro: "For independent, bootstrapped, or early-stage startups applying directly without a partner referral."
+    max_value: 7200
+    url: "https://specgit.com/startups"
+    benefits:
+      - "100% off specgit Pro ($0/seat/month) in Year 1 for up to 50 editor seats"
+      - "50% off specgit Pro ($4/seat/month) in Year 2 for up to 50 editor seats"
+      - "Up to $7,200 in total savings over 24 months"
+      - "No investor or accelerator affiliation required"
+      - "Unlimited free viewers and commenters plus remote MCP agent access"
+    benefits_level: 2
+    duration:
+      - "24 months (12 months free + 12 months at 50% off)"
+    eligibility:
+      - "Software or product startup under 5 years old"
+      - "Under $5M in total funding raised"
+      - "New paying specgit organization with an active GitHub org"
+      - "Application submitted with a company work email"
+    effort_level: 1
+    steps_to_apply:
+      - name: "Apply in 60 seconds"
+        description: "Submit your company name, website, GitHub organization, and work email at specgit.com/startups."
+        action: "Apply Now"
+        action_url: "https://specgit.com/startups"
+      - name: "Activate your organization"
+        description: "Applications are reviewed within 1 to 2 business days; approved teams receive an organization-locked activation link."
+
+faq:
+  - question: "Who is eligible for specgit for startups?"
+    answer: "New paying software or product startups under 5 years old with under $5M in total funding raised, an active GitHub organization, and a company work email."
+  - question: "Do I need an investor or accelerator to apply?"
+    answer: "No. Bootstrapped and independent startups can apply directly on the Direct track for up to 50 discounted Pro seats (up to $7,200 in savings over 24 months)."
+  - question: "What happens after the 24-month startup program ends?"
+    answer: "After Year 2, seats move to standard specgit Pro monthly pricing ($8 per editor seat per month), or you can adjust seats or cancel before renewal. Viewing and commenting remain free."
