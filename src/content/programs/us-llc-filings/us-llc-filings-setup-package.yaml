@@ -1,0 +1,70 @@
+draft: false
+provider_slug: us-llc-filings
+title: Complete US LLC Setup Package
+meta_title: "US LLC Filings: Save $360 on the Complete US LLC Setup Package"
+intro: >-
+  10% off the Complete US LLC Setup Package: $3,238 instead of $3,598 (save
+  $360)
+description: >-
+  The Complete US LLC Setup Package combines three essential services for
+  non-US founders establishing a single-member LLC without Effectively
+  Connected Income (ECI): expedited US LLC formation, US business bank account
+  opening, and preparation and filing of Form 5472 + 1120 for your LLC's
+  formation year. Our specialists provide guidance and manage the entire
+  process remotely. If your first bank application is declined, we submit a
+  follow-up application to an alternative banking provider. Purchased
+  separately, the three services cost $3,598. The package price is $3,238,
+  saving you $360 (10%). Our team will contact you within one business day of
+  placing your order to get started.
+status: Active
+tags:
+  - compliance
+  - finance
+url: https://usllcfilings.com/services/llc-setup-package/
+value_type: discount
+currency: USD
+min_value: 10
+max_value: 10
+community_notes: []
+tiers:
+  - name: Complete US LLC Setup Package
+    intro: >-
+      Save $360 (10%): US LLC formation, US business banking setup and your first
+      Form 5472 + 1120 filing. Designed for non-US founders. Fully remote.
+    max_value: 10
+    url: https://usllcfilings.com/services/llc-setup-package/
+    benefits:
+      - US LLC formation
+      - US business bank account opening
+      - Form 5472 + 1120 filing for your LLC's formation year
+      - $3,238 instead of $3,598 for the three services bought separately
+    benefits_level: 1
+    duration:
+      - "Ongoing: available with no fixed end date."
+    eligibility:
+      - >-
+        Designed for non-US founders establishing a single-member LLC that will
+        operate from outside the United States and is not expected to generate
+        Effectively Connected Income (ECI). If you anticipate generating ECI,
+        establishing a physical presence in the US, hiring US-based employees or
+        forming an LLC with multiple owners, contact us to discuss a tailored
+        solution.
+      - One package per LLC
+    effort_level: 1
+    steps_to_apply:
+      - name: Place your order
+        description: >-
+          Our team will contact you within one business day to collect the
+          required information and get started.
+        action: Order now
+        action_url: https://buy.stripe.com/7sY6oH8jI4AW6J3bZ7e7m0n
+faq:
+  - question: Unsure whether you can get a US bank account?
+    answer: >-
+      Unsure whether your country of residence or business activity may face
+      banking restrictions? Contact us before you order and we will check your
+      eligibility with our banking partners.
+  - question: Already have a US LLC?
+    answer: >-
+      Already have a US LLC? Request a free compliance check. Our team will assess
+      your filing status and identify any outstanding requirements.
