@@ -1,0 +1,83 @@
+draft: false
+provider_slug: magichour
+title: Magic Hour Free Tier
+meta_title: Magic Hour Free Tier - 300 Signup Credits + 700 Daily Claim Credits
+intro: >-
+  Magic Hour offers a free tier with no credit card required, combining public
+  no-signup tool allowances with 300 signup credits and up to 700 additional
+  daily claim credits for new accounts.
+description: >-
+  The Magic Hour free tier lets creators, startups, and developers test AI video,
+  image, and audio workflows without an upfront subscription or credit card.
+  Selected public tools include no-signup allowances, while creating a free
+  account adds 300 signup credits and saved projects. Basic accounts can also
+  claim 100 credits daily up to 7 lifetime claims (1,000 total account credits,
+  approximately $2.50 in value based on the $10 for 4,000 one-time credit pack),
+  separately from no-signup tool allowances.
+status: Active
+tags:
+  - ai
+  - video
+  - media
+  - api
+  - free trial
+url: https://magichour.ai/pricing
+value_type: credits
+currency: USD
+max_value: 2.5
+date: 2026-12-17
+tiers:
+  - name: Free Account & Daily Credits
+    intro: >-
+      Free Magic Hour account with 300 signup credits, up to 7 daily 100-credit
+      claims, saved projects, and separate no-signup public tool allowances.
+    max_value: 2.5
+    url: https://magichour.ai/pricing
+    benefits:
+      - 300 free signup credits and saved projects on a free account
+      - 100 daily claimable credits for basic accounts (up to 7 lifetime claims)
+      - Separate no-signup allowances on selected public AI tools
+      - No credit card required to get started
+      - Access to browser-based video, image, and audio generation tools
+    benefits_level: 1
+    duration:
+      - Signup credits plus up to 7 lifetime daily credit claims
+    eligibility:
+      - Any new user creating a free Magic Hour account
+      - Compliance with Magic Hour terms of service
+    effort_level: 1
+    steps_to_apply:
+      - name: Try public tools or create a free account
+        description: >-
+          Visit Magic Hour to try selected public tools without an account or
+          sign up for a free account to receive 300 signup credits and saved
+          projects.
+        action: View Pricing & Free Tier
+        action_url: https://magichour.ai/pricing
+      - name: Claim daily basic-account credits
+        description: >-
+          Log in to your basic account to claim 100 credits per day (up to 7
+          total lifetime claims) as you evaluate workflows.
+        action: Open Magic Hour
+        action_url: https://magichour.ai/
+      - name: Explore API documentation
+        description: >-
+          Developers integrating video, image, or audio generation into
+          applications can review the REST API and SDK documentation.
+        action: Read API Docs
+        action_url: https://docs.magichour.ai/
+faq:
+  - question: Do I need a credit card to use the Magic Hour free tier?
+    answer: >-
+      No. You can try selected public tools without an account or credit card,
+      and creating a free account does not require payment details.
+  - question: How many free credits does a new Magic Hour account receive?
+    answer: >-
+      Creating a free account provides 300 signup credits and saved projects, and
+      basic accounts can claim 100 credits daily up to 7 total lifetime claims
+      (1,000 account credits total), separate from no-signup tool allowances.
+  - question: Does Magic Hour require a subscription if I need more credits later?
+    answer: >-
+      No. In addition to monthly and annual plans, Magic Hour offers one-time
+      credit packs starting at $10 for 4,000 credits, and unused credit-pack
+      credits do not expire.
