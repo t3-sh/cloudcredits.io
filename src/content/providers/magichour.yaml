@@ -1,0 +1,17 @@
+active: true
+name: Magic Hour
+short_name: Magic Hour
+slug: magichour
+color: "#7c3aed"
+url: https://magichour.ai
+intro: >-
+  Browser-based AI video, image, and audio creation and editing platform for
+  creators, teams, and developers with a REST API and official SDKs.
+best_deal: 1,000 free credits + no-signup tool allowances
+video: ""
+tags:
+  - ai
+  - video
+  - media
+  - api
+  - saas
